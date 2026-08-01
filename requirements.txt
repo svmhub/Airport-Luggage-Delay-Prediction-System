@@ -1,0 +1,15 @@
+ipykernel
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+feature_engineering
+plotly
+missingno
+xgboost
+lightgbm
+catboost
+shap
+streamlit
+streamlit-option-menu
