@@ -16,14 +16,23 @@ The project integrates data preprocessing, feature engineering, machine learning
 ```
 Airport-Luggage-Delay-Prediction-System/
 │
-├── app.py
+├── Luggage_Handling_App.py
 ├── requirements.txt
 ├── README.md
 ├── LICENSE
-├── .gitignore
+├── data/
+│   ├── luggage_dataset.csv
+│   ├── EDA_Correlation_Report.csv
+│   ├── eda_processed_dataset.csv
+│   ├── model_evaluation.csv
+│   ├── model_comparison.csv
+│   ├── feature_importance.csv
+│   ├── cleaned_luggage_dataset.csv
+│   ├── feature_engineered_dataset.csv
+│   ├── preprocessor.pkl
 │
 ├── models/
-|   ├── pipeline.pkl
+|   ├── pipeline.pkl(Not uploaded yet)
 │
 ├── notebooks/
 │   ├── 01_Data_Understanding.ipynb
@@ -34,12 +43,6 @@ Airport-Luggage-Delay-Prediction-System/
 │   └── 06_Model_Evaluation.ipynb
 │
 ├── pages/
-│
-├── utils/
-│   ├── helper.py
-│   ├── constants.py(I did not use it anywhere)
-│
-├── assets/
 │   ├── home.py
 │   ├── feature.py
 │   ├── about.py
@@ -48,9 +51,10 @@ Airport-Luggage-Delay-Prediction-System/
 │   ├── prediction.py
 │   └── performance.py
 │
-└── data/
-│   ├── model_comparison.csv
-│   ├── feature_importance.csv
-│   ├── cleaned_luggage_dataset.csv
-│   ├── feature_engineered_dataset.csv
+├── utils/
+│   ├── helper.py
+│   ├── constants.py(I did not use it anywhere)
+│
+└── srv/
+│   ├── actual_vs_predict.png
 ```
